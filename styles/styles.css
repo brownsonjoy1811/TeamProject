@@ -1,4 +1,75 @@
-h1{
+/* h1{
     color: aqua;
     background-color: blueviolet;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+.menu{
+    background-color: rgb(243, 245, 247);
+    width: 500px;
+    height: 70vh;
+    padding: 20px;
+    margin: auto;
+    border-radius: 30px;
+}
+.menu h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.fmeal{
+    background-color: #e2e2eb;
+    border-radius: 20px;
+    padding: 20px;
+}
+.break{
+    display: flex;
+    justify-content: space-between;
+    /* gap: 300px; */
+}
+.break img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    
+}
+.smeal{
+    margin-top: 15px;
+    background-color: #e2e2eb;
+    border-radius: 20px;
+    padding: 20px;
+}
+.lunch{
+    display: flex;
+    justify-content: space-between;
+}
+.lunch img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+.tmeal{
+    margin-top: 15px;
+    background-color: #e2e2eb;
+    border-radius: 20px;
+    padding: 20px;
+}
+.dinner{
+    display: flex;
+    justify-content: space-between;
+}
+.dinner img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;   
+}
+/* .dot{
+    width: 10px;
+    height: 10px;
+    background-color: purple;
+    border-radius: 50%;
+} */
