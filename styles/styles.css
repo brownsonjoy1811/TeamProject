@@ -1,44 +1,46 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-header{
-    justify-content: space-between;
+
+
+footer{
+    background-color: black;
+    color: gray;
+    font-size: 15px;
+    padding: 50px;
     display: flex;
+    gap: 100px;
+    padding-left: 20px;
+    line-height: 1.5;
+}
+.prefooter{
+    background-color: #222222;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    position: sticky;
-    padding: 20px;
+    flex-direction: column;
+    margin-top: 10px;
+    padding-bottom: 30px;
 }
-header button{
-    padding: 15px 25px;
+.prefooter h2{
+    margin-bottom: 15px;
+}
+.prefooter button{
+    color: white;
+    background-color: green;
+    padding: 8px 30px;
     border: none;
-    border-radius: 35px;
-    color: #ffffff;
-    background-color: #ff0000;
-    cursor: pointer;
-    /* margin-top: 36px; */
-    transition: all 0.3s;
+    border-radius: 5px;
 }
-header button:hover{
-    transform: scale(1.1);
-    background-color: #39e739;
+.prefooter button:hover{
+    box-shadow: 0 0 15px greenyellow;
 }
-
-
-header nav a{
-    margin-right: 16px;
-    display: inline-block;
-    text-decoration: none;
-    color: #000000;
-    transition: 0.2s ease ;
+input[type="email"]{
+    border-color: black;
+    font-family: cursive;
+    padding: 5px 13px;
+    
 }
-header nav a:hover{
-    transform: translateY(-5px);
-}
-
-header h1{
-    color: #ff0000;
-    font-size: 18px;
-    font-weight: bold;
+input[type="email"]:focus{
+    outline: none;
+    border-color: greenyellow;
 }
