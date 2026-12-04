@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    padding: 20px;
+}
+header button{
+    padding: 15px 25px;
+    border: none;
+    border-radius: 35px;
+    color: #ffffff;
+    background-color: #ff0000;
+    cursor: pointer;
+    /* margin-top: 36px; */
+    transition: all 0.3s;
+}
+header button:hover{
+    transform: scale(1.1);
+    background-color: #39e739;
+}
+
+
+header nav a{
+    margin-right: 16px;
+    display: inline-block;
+    text-decoration: none;
+    color: #000000;
+    transition: 0.2s ease ;
+}
+header nav a:hover{
+    transform: translateY(-5px);
+}
+
+header h1{
+    color: #ff0000;
+    font-size: 18px;
+    font-weight: bold;
+}
